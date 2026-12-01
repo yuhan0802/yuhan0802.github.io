@@ -80,11 +80,12 @@ My current research focuses on embodied intelligence and multimodal large langua
 <div class='paper-box' data-year='2027'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI2027.png' alt="Overview of GTPruner: geometry-centric token pruning for 3D multimodal large language models" loading="lazy" decoding="async" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Geometry is the Top Priority: Accelerating 3D Multimodal Large Language Models via Geometry-centric Token Pruning](assets/papers/GTPruner_AAAI2027.pdf)
+Geometry is the Top Priority: Accelerating 3D Multimodal Large Language Models via Geometry-centric Token Pruning
+<!-- Paper title link: [Geometry is the Top Priority: Accelerating 3D Multimodal Large Language Models via Geometry-centric Token Pruning](assets/papers/GTPruner_AAAI2027.pdf) -->
 
 **Yuhan Liu**, Jingcheng Chen, Yongjian Deng, et al.
 
-<p class="paper-links"><a href="assets/papers/GTPruner_AAAI2027.pdf">Paper</a></p>
+<!-- <p class="paper-links"><a href="assets/papers/GTPruner_AAAI2027.pdf">Paper</a></p> -->
 <p class="paper-summary">GTPruner accelerates 3D multimodal large language models through training-free, geometry-centric token pruning. Local spatial graphs and geometry-instructed token selection preserve spatial coverage, achieving a 2.68× speed-up while retaining 95.5% of average performance with 90% of visual tokens pruned.</p>
 </div>
 </div>
