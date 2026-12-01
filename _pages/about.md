@@ -28,6 +28,10 @@ My current research focuses on embodied intelligence and multimodal large langua
 <section class="news-section" aria-labelledby="news">
 <ol id="news-list" class="news-timeline">
   <li class="news-item">
+    <time datetime="2026-12">DEC 2026</time>
+    <p>Paper "<span class="news-paper-title">Geometry is the Top Priority: Accelerating 3D Multimodal Large Language Models via Geometry-centric Token Pruning</span>" accepted by AAAI 2027!</p>
+  </li>
+  <li class="news-item">
     <time datetime="2026-07">JUL 2026</time>
     <p>Paper "<span class="news-paper-title">Video Frame Interpolation via Asymmetric Refinement with the Event-based Reference.</span>" accepted by TCSVT 2026!</p>
   </li>
@@ -43,7 +47,7 @@ My current research focuses on embodied intelligence and multimodal large langua
     <time datetime="2025-09">SEP 2025</time>
     <p>Paper "<span class="news-paper-title">Event-based Video Interpolation via Complementary Motion Information</span>" accepted by EAAI 2025!</p>
   </li>
-  <li class="news-item">
+  <li class="news-item" hidden>
     <time datetime="2025-09">SEP 2025</time>
     <p>Paper "<span class="news-paper-title">EPA: Boosting Event-based Video Frame Interpolation with Perceptually Aligned Learning</span>" accepted by NIPS 2025!</p>
   </li>
@@ -71,6 +75,18 @@ My current research focuses on embodied intelligence and multimodal large langua
   <button type="button" data-publication-sort="citations" aria-pressed="true">Most cited</button>
   <button type="button" data-publication-sort="latest" aria-pressed="false">Latest</button>
   <span class="publication-sort-status" role="status" aria-live="polite">Loading citation counts…</span>
+</div>
+
+<div class='paper-box' data-year='2027'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI2027.png' alt="Overview of GTPruner: geometry-centric token pruning for 3D multimodal large language models" loading="lazy" decoding="async" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Geometry is the Top Priority: Accelerating 3D Multimodal Large Language Models via Geometry-centric Token Pruning](assets/papers/GTPruner_AAAI2027.pdf)
+
+**Yuhan Liu**, Jingcheng Chen, Yongjian Deng, et al.
+
+<p class="paper-links"><a href="assets/papers/GTPruner_AAAI2027.pdf">Paper</a></p>
+<p class="paper-summary">GTPruner accelerates 3D multimodal large language models through training-free, geometry-centric token pruning. Local spatial graphs and geometry-instructed token selection preserve spatial coverage, achieving a 2.68× speed-up while retaining 95.5% of average performance with 90% of visual tokens pruned.</p>
+</div>
 </div>
 
 <div class='paper-box' data-scholar-id='Tzv0bjoAAAAJ:eQOLeE2rZwMC' data-year='2026'><div class='paper-box-image'><div><div class="badge">TCSVT 2026</div><img src='images/TCSVT2026.png' alt="Overview of Video Frame Interpolation via Asymmetric Refinement with the Event-based Reference" loading="lazy" decoding="async" width="100%"></div></div>
