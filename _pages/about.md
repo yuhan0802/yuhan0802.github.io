@@ -86,6 +86,7 @@ Geometry is the Top Priority: Accelerating 3D Multimodal Large Language Models v
 **Yuhan Liu**, Jingcheng Chen, Yongjian Deng, et al.
 
 <!-- <p class="paper-links"><a href="assets/papers/GTPruner_AAAI2027.pdf">Paper</a></p> -->
+<p class="paper-links"><a href="https://github.com/yuhan0802/GTPruner">Code</a></p>
 <p class="paper-summary">GTPruner accelerates 3D multimodal large language models through training-free, geometry-centric token pruning. Local spatial graphs and geometry-instructed token selection preserve spatial coverage, achieving a 2.68× speed-up while retaining 95.5% of average performance with 90% of visual tokens pruned.</p>
 </div>
 </div>
